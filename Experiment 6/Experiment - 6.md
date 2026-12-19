@@ -26,9 +26,12 @@ To construct and verify the UJT relaxation oscillator and its output waveform.
 
 ## CIRCUIT DIAGRAM:
 
-<img width="700" alt="UJT relaxation oscillator circuit" src="images/exp6_ujt_circuit.png" />
+<img width="926" height="717" alt="WhatsApp Image 2026-12-19 at 2 13 05 PM" src="https://github.com/user-attachments/assets/1ce84242-3aa1-4880-b909-ad3735c8c885" />
+
 
 ## UJT PIN DETAILS:
+<img width="1350" height="630" alt="pin details" src="https://github.com/user-attachments/assets/5c081fe2-2c88-42ee-a424-551f1afb0e26" />
+
 - **E** – Emitter (pin 1, next to the tab), **B1** – Base 1 (pin 2), **B2** – Base 2 (pin 3)
 - **Multimeter check:** B1–B2 reads about 4.7–9.1 kΩ in both directions (R<sub>BB</sub>). E–B1 and E–B2 behave like diodes: they conduct with the meter's + lead on E.
 
@@ -84,8 +87,6 @@ Where,
 8. Draw the waveforms on graph sheets with the same time axis.
 
 ## MODEL GRAPH:
-
-<img width="760" alt="UJT relaxation oscillator waveforms" src="images/exp6_ujt_waveforms.png" />
 
 - **V<sub>C</sub> (emitter):** sawtooth (exponential rise from V<sub>V</sub> to V<sub>P</sub>, then a fast fall)
 - **V<sub>B1</sub>:** sharp positive trigger pulses, one each time the capacitor discharges
