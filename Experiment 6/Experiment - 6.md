@@ -29,9 +29,6 @@ To construct and verify the UJT relaxation oscillator and its output waveform.
 <img width="700" alt="UJT relaxation oscillator circuit" src="images/exp6_ujt_circuit.png" />
 
 ## UJT PIN DETAILS:
-
-<img width="800" alt="2N2646 pin details and equivalent circuit" src="images/exp6_ujt_pins.png" />
-
 - **E** – Emitter (pin 1, next to the tab), **B1** – Base 1 (pin 2), **B2** – Base 2 (pin 3)
 - **Multimeter check:** B1–B2 reads about 4.7–9.1 kΩ in both directions (R<sub>BB</sub>). E–B1 and E–B2 behave like diodes: they conduct with the meter's + lead on E.
 
